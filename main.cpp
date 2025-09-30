@@ -15,6 +15,7 @@ struct BinaryTreeNode {
 
 void inOrder(BinaryTreeNode* root);
 void preOrder(BinaryTreeNode* root);
+void postOrder(BinaryTreeNode* root);
 
 <<<<<<< HEAD
 int main() {
@@ -46,4 +47,14 @@ void inOrder(BinaryTreeNode* root) {
     preOrder(root->left);
     preOrder(root->left);
 
+ }
+
+ void postOrder(BinaryTreeNode* root) {
+    if(!root) {
+        return;
+    }
+
+     preOrder(root->left);
+     preOrder(root->right);
+     cout << root->data << " ";
  }
