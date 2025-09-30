@@ -16,6 +16,9 @@ struct BinaryTreeNode {
 void inOrder(BinaryTreeNode* root);
 void preOrder(BinaryTreeNode* root);
 void postOrder(BinaryTreeNode* root);
+void levelOrder(BinaryTreeNode* root);
+void levelOrder(BinaryTreeNode* root);
+void freeTree(BinaryTreeNode* root);
 
 <<<<<<< HEAD
 int main() {
@@ -57,4 +60,41 @@ void inOrder(BinaryTreeNode* root) {
      preOrder(root->left);
      preOrder(root->right);
      cout << root->data << " ";
+ }
+
+ void levelOrder(BinaryTreeNode* root) {
+    if(!root) {
+        return;
+    }
+
+    queue<BinaryTreeNode*> q;
+
+    q.push(root);
+
+     while(!q.empty()) {
+
+         BinaryTreeNode* current = q.front();
+         q.pop();
+
+          cout << current->data << " ";
+
+        if(current->left) {
+            q.push(current->left);
+        }
+
+        if(current->right) {
+            q.push(current->right);
+        }
+     }
+ }
+
+ void freeTree(BinaryTreeNode* root) {
+    if(!root) {
+        return;
+    }
+
+     freeTree(root->left);
+     freeTree(root->right);
+
+     delete root;
  }
