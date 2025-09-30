@@ -13,8 +13,37 @@ struct BinaryTreeNode {
        }
 };
 
+void inOrder(BinaryTreeNode* root);
+void preOrder(BinaryTreeNode* root);
+
+<<<<<<< HEAD
 int main() {
 
 
     return 0;
 }
+=======
+
+
+
+void inOrder(BinaryTreeNode* root) {
+    if (!root) {
+        return;
+    }
+
+     inOrder(root->left);
+     cout << root->data << " ";
+     inOrder(root->right);
+>>>>>>> feature-branch-one
+}
+
+ void preOrder(BinaryTreeNode* root) {
+    if(!root) {
+        return;
+    }
+
+     cout << root->data << " ";
+    preOrder(root->left);
+    preOrder(root->left);
+
+ }
