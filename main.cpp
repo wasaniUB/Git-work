@@ -1,4 +1,5 @@
 #include <iostream>
+#include <queue>
 using namespace std;
 
 struct BinaryTreeNode {
@@ -20,7 +21,7 @@ void levelOrder(BinaryTreeNode* root);
 void levelOrder(BinaryTreeNode* root);
 void freeTree(BinaryTreeNode* root);
 
-<<<<<<< HEAD
+//<<<<<<< HEAD
 int main() {
 
     BinaryTreeNode* root = new BinaryTreeNode("A");
@@ -33,28 +34,28 @@ int main() {
         
          cout << "In-order: ";
 
-          inorder(root);
+          inOrder(root);
            cout << "\n";
            cout << "Pre-order: ";
 
-          preorder(root);
+          preOrder(root);
             cout << "\n";
             cout << "Post-order: ";
 
-          postorder(root);
+          postOrder(root);
           cout << "\n";
 
           cout << "Level-order: ";
 
-          levelorder(root);
+          levelOrder(root);
              cout << "\n";
 
      // Always free dynamically allocated memory
           freeTree(root);
-          
+
     return 0;
 }
-=======
+//=======
 
 
 
@@ -66,7 +67,7 @@ void inOrder(BinaryTreeNode* root) {
      inOrder(root->left);
      cout << root->data << " ";
      inOrder(root->right);
->>>>>>> feature-branch-one
+//>>>>>>> feature-branch-one
 }
 
  void preOrder(BinaryTreeNode* root) {
@@ -76,7 +77,7 @@ void inOrder(BinaryTreeNode* root) {
 
      cout << root->data << " ";
     preOrder(root->left);
-    preOrder(root->left);
+    preOrder(root->right);
 
  }
 
